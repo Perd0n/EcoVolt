@@ -24,16 +24,21 @@ img {
 /* HEADER */
 
 .top {
-    background: white;
+    background: #172a2c;
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
-    padding: 12px 5% 0;
+    justify-content: space-between;
+    padding: 8px 7%;
+    gap: 30px;
+    min-height: 95px;
 }
 
 .logo-link {
-    display: block;
-    width: min(430px, 85vw);
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    width: 160px;
 }
 
 .logo {
@@ -43,17 +48,18 @@ img {
 }
 
 .navigation {
-    width: 100%;
+    flex: 1;
     display: flex;
-    justify-content: center;
+    justify-content: flex-end;
+    align-items: center;
     flex-wrap: wrap;
-    gap: 12px 38px;
-    padding: 22px 10px;
-    border-top: 1px solid #e7eee8;
+    gap: 15px 35px;
+    padding: 15px 0;
+    border-top: none;
 }
 
 .navigation a {
-    color: #31563d;
+    color: #e5f0e7;
     text-decoration: none;
     font-size: 14px;
     font-weight: bold;
@@ -61,7 +67,7 @@ img {
 }
 
 .navigation a:hover {
-    color: #60b84d;
+    color: #65cf79;
 }
 
 /* HERO */
@@ -634,8 +640,21 @@ footer {
 }
 
 @media (max-width: 600px) {
+    .top {
+        flex-direction: column;
+        gap: 5px;
+        padding: 10px 5%;
+    }
+
+    .logo-link {
+        width: 140px;
+    }
+
     .navigation {
+        width: 100%;
+        justify-content: center;
         gap: 15px 20px;
+        padding: 15px 5px;
     }
 
     .navigation a {
